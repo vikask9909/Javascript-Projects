@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Quiz Game</title>
     <link rel="stylesheet" href="style.css">
 
     <link
@@ -14,21 +14,22 @@
 
 <body>
 
-    <h1>hey aaasa</h1>
+    
 
     <div class="container">
 
         <!-- First Screen -->
-        <div class="screen-active" id="screen-start">
+        <div class="screen active" id="screen-start">
             <h1>Quiz Time!</h1>
             <p>Test Your Knowledge with these fun and challenging quiz question</p>
-        </div>
         <button id="start-btn">Start Quiz</button>
+        </div>
+        
 
         <!-- Second Screen -->
         <div class="screen" id="quiz-screen">
-            <div class="question-header">
-                <h2 id="questiontext">
+            <div class="quiz-header">
+                <h2 id="question-text">
                     Question
                 </h2>
                 <div class="quiz-info">
@@ -51,6 +52,7 @@
                     <p>You scored <span id="final-score">0</span> out of <span id="max-score">5</span></p>
                     <div id="result-message">Good Job!</div>
                 </div>
+                <button id="restat-btn">Restart Quiz</button>
             </div>
 
         </div>
